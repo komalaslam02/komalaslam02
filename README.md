@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Komal Aslam, E-commerce Listing and Marketplace Specialist" width="100%">
+<img src="banner.svg" alt="Komal Aslam, E-commerce Listing and Marketplace Specialist" width="100%">
 
 <br>
 
@@ -13,13 +13,13 @@ E-commerce listing specialist with hands-on eBay SEO experience and a Computer S
 
 <br>
 
-<img src="assets/highlights.svg" alt="Highlights: 2 years experience, 3.6 GPA, 20 tools and technologies, 3 languages" width="100%">
+<img src="highlights.svg" alt="Highlights: 2 years experience, 3.6 GPA, 20 tools and technologies, 3 languages" width="100%">
 
 </div>
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="divider.svg" alt="" width="100%">
 
-<img src="assets/section-about.svg" alt="About Me" width="100%">
+<img src="section-about.svg" alt="About Me" width="100%">
 
 - I work on **eBay product listings**: research, SEO-focused titles and descriptions, pricing analysis, and keeping listing details accurate.
 - I have **2 years of hands-on experience** in eBay clothing reselling and marketplace operations.
@@ -28,24 +28,24 @@ E-commerce listing specialist with hands-on eBay SEO experience and a Computer S
 - My technical toolbox covers **web development** (HTML5, CSS, JavaScript, React, Django, Node.js), **databases** and **cloud & DevOps** tools.
 - Languages: English, Urdu, Punjabi.
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="divider.svg" alt="" width="100%">
 
-<img src="assets/section-experience.svg" alt="Experience" width="100%">
+<img src="section-experience.svg" alt="Experience" width="100%">
 
 | Role | Company | Period | What I do |
 |---|---|---|---|
 | Jr. eCommerce Assistant | Dt's Solution Company | 2025 – Present | Handle e-commerce operations and product listings, mainly on eBay. Product research, SEO-focused listing creation, pricing analysis, and improving product information to boost visibility and support sales. |
 | Data Entry (Freelancer) | Remote, civil engineering client | 2024 – 2025 | Recorded materials and items used in building projects and prepared organized billing information to calculate and track total project expenses. Worked on documentation, cost calculation, data accuracy and record management. |
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="divider.svg" alt="" width="100%">
 
-<img src="assets/section-timeline.svg" alt="Career Timeline" width="100%">
+<img src="section-timeline.svg" alt="Career Timeline" width="100%">
 
-<img src="assets/timeline.svg" alt="Career timeline: education 2019 to 2026, work 2024 to present" width="100%">
+<img src="timeline.svg" alt="Career timeline: education 2019 to 2026, work 2024 to present" width="100%">
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="divider.svg" alt="" width="100%">
 
-<img src="assets/section-tools.svg" alt="Tools and Platforms" width="100%">
+<img src="section-tools.svg" alt="Tools and Platforms" width="100%">
 
 **Frontend**
 
@@ -90,9 +90,9 @@ E-commerce listing specialist with hands-on eBay SEO experience and a Computer S
 ![MS Excel](https://img.shields.io/badge/MS_Excel-217346?style=for-the-badge)
 ![Foundations of Cybersecurity](https://img.shields.io/badge/Foundations_of_Cybersecurity-14B8A6?style=for-the-badge)
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="divider.svg" alt="" width="100%">
 
-<img src="assets/section-competencies.svg" alt="Core Competencies" width="100%">
+<img src="section-competencies.svg" alt="Core Competencies" width="100%">
 
 | Area | What it covers |
 |---|---|
@@ -105,18 +105,18 @@ E-commerce listing specialist with hands-on eBay SEO experience and a Computer S
 | Security awareness | Foundations of Cybersecurity |
 | Languages | English, Urdu, Punjabi |
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="divider.svg" alt="" width="100%">
 
-<img src="assets/section-education.svg" alt="Education" width="100%">
+<img src="section-education.svg" alt="Education" width="100%">
 
 | Degree | Institute | Years | Result |
 |---|---|---|---|
 | Bachelor of Science in Computer Science | Gomal University | 2021 – 2026 | GPA 3.6 / 4.0 |
 | F.Sc. Pre-Engineering | The Educators | 2019 – 2021 | Grade A |
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="divider.svg" alt="" width="100%">
 
-<img src="assets/section-stats.svg" alt="GitHub Stats" width="100%">
+<img src="section-stats.svg" alt="GitHub Stats" width="100%">
 
 <div align="center">
 
@@ -125,15 +125,15 @@ E-commerce listing specialist with hands-on eBay SEO experience and a Computer S
 
 </div>
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="divider.svg" alt="" width="100%">
 
-<img src="assets/section-connect.svg" alt="Let's Connect" width="100%">
+<img src="section-connect.svg" alt="Let's Connect" width="100%">
 
 Open to connecting about e-commerce listings, marketplace work and digital marketing.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/komal-aslam-4b2857289/)
 [![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:komalaslamdev@gmail.com)
 
-<img src="assets/divider.svg" alt="" width="100%">
+<img src="divider.svg" alt="" width="100%">
 
 <div align="center"><sub>Komal Aslam</sub></div>
