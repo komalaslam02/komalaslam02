@@ -6,7 +6,7 @@
   </a>
 
   <p align="center">
-    <strong>💻 Software Engineering | 🛒 SEO Listing | 📱 Social Media Marketing | 📣 Google Ads &amp; TikTok Ads | 🎯 Meta Ads</strong><br>
+    <strong>💻 Software Engineering | 🛒 Ebay SEO Listing | 📱 Social Media Marketing | 📣 Google Ads &amp; TikTok Ads | 🎯 Meta Ads</strong><br>
     🎓 <em>BSCS in Computer Science &bull; Gomal University (GPA 3.6 / 4.0)</em><br>
     🏫 <em>F.Sc. Pre-Engineering &bull; The Educators</em><br>
     📍 <em>Sahiwal, Pakistan &bull; English, Urdu &amp; Punjabi</em>
