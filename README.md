@@ -1,139 +1,110 @@
 <div align="center">
 
-<img src="banner.svg" alt="Komal Aslam, E-commerce Listing and Marketplace Specialist" width="100%">
+  <!-- Animated Typing SVG Header -->
+  <a href="https://www.linkedin.com/in/komal-aslam-4b2857289/">
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&size=32&duration=3000&pause=1000&color=C2737F&center=true&vCenter=true&width=750&height=70&lines=Software+Engineering;eBay+SEO+Listing;Social+Media+Marketing;Google+Ads+%26+TikTok+Ads" alt="Typing SVG" />
+  </a>
 
-<br>
+  <p align="center">
+    <strong>💻 Software Engineering | 🛒 SEO Listing | 📱 Social Media Marketing | 📣 Google Ads &amp; TikTok Ads | 🎯 Meta Ads</strong><br>
+    🎓 <em>BSCS in Computer Science &bull; Gomal University (GPA 3.6 / 4.0)</em><br>
+    🏫 <em>F.Sc. Pre-Engineering &bull; The Educators</em><br>
+    📍 <em>Sahiwal, Pakistan &bull; English, Urdu &amp; Punjabi</em>
+  </p>
 
-E-commerce listing specialist with hands-on eBay SEO experience and a Computer Science degree, working across marketplaces and web technologies.
+  <!-- Social Badges -->
+  <p align="center">
+    <a href="https://www.linkedin.com/in/komal-aslam-4b2857289/" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:komalaslamdev@gmail.com">
+      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+  </p>
 
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Komal_Aslam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/komal-aslam-4b2857289/)
-[![Email](https://img.shields.io/badge/Email-komalaslamdev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:komalaslamdev@gmail.com)
-
-<br>
-
-<img src="highlights.svg" alt="Highlights: 2 years experience, 3.6 GPA, 20 tools and technologies, 3 languages" width="100%">
+  <!-- Highlights -->
+  <p align="center">
+    <img src="https://img.shields.io/badge/Experience-2%2B_Years-C2737F?style=for-the-badge&labelColor=1a1a22" alt="2+ years experience" />
+    <img src="https://img.shields.io/badge/Listings-10%2C000%2B-E4DAAE?style=for-the-badge&labelColor=1a1a22" alt="10,000+ listings" />
+    <img src="https://img.shields.io/badge/Stores-50%2B-B4BECF?style=for-the-badge&labelColor=1a1a22" alt="50+ stores" />
+  </p>
 
 </div>
 
-<img src="divider.svg" alt="" width="100%">
+---
 
-<img src="section-about.svg" alt="About Me" width="100%">
+### 🧠 About Me
 
-- I work on **eBay product listings**: research, SEO-focused titles and descriptions, pricing analysis, and keeping listing details accurate.
-- I have **2 years of hands-on experience** in eBay clothing reselling and marketplace operations.
-- I hold a **Bachelor of Science in Computer Science** from Gomal University (GPA 3.6 / 4.0).
-- I also work with **data entry, billing and documentation**, and I am building skills in **Meta & Google Ads** and digital marketing.
-- My technical toolbox covers **web development** (HTML5, CSS, JavaScript, React, Django, Node.js), **databases** and **cloud & DevOps** tools.
-- Languages: English, Urdu, Punjabi.
+- 🛒 **eCommerce Listing &amp; Marketplace Specialist** with **2+ years** of hands-on eBay experience, creating SEO-focused titles and descriptions for clothing stores in the USA and UK.
+- 💼 Currently working as a **Jr. eCommerce Assistant** at **Dt's Solution Company**: product research, pricing analysis and listing optimization.
+- 📊 Previously a freelance **Remote Data Entry &amp; Billing Assistant** for a civil engineering client (2024 – 2025).
+- 📣 Trained in **Meta &amp; Google Ads** and digital marketing through course projects.
+- 💻 **Computer Science graduate (BSCS)**, now learning web development and building my first projects.
+- 🤝 Open to connecting about eBay listings, marketplace work and digital marketing.
+- ⚡ **Philosophy:** Attention to detail, accurate listings, and always learning something new.
 
-<img src="divider.svg" alt="" width="100%">
+---
 
-<img src="section-experience.svg" alt="Experience" width="100%">
+### 02 — STACK &amp; CRAFT / Skills that work.
 
-| Role | Company | Period | What I do |
-|---|---|---|---|
-| Jr. eCommerce Assistant | Dt's Solution Company | 2025 – Present | Handle e-commerce operations and product listings, mainly on eBay. Product research, SEO-focused listing creation, pricing analysis, and improving product information to boost visibility and support sales. |
-| Data Entry (Freelancer) | Remote, civil engineering client | 2024 – 2025 | Recorded materials and items used in building projects and prepared organized billing information to calculate and track total project expenses. Worked on documentation, cost calculation, data accuracy and record management. |
+#### 🛒 eBay &amp; E-commerce
+*RESEARCH &bull; OPTIMIZE &bull; LIST*
+- **Stack:** `eBay SEO Listing` &bull; `Bulk Product Listing` &bull; `Product Research` &bull; `Competitive Pricing` &bull; `Titles & Descriptions`
+- SEO-focused eBay titles and descriptions that improve visibility
+- Competitive pricing research and product information optimization
+- Managing clothing product listings with strong attention to detail
 
-<img src="divider.svg" alt="" width="100%">
+#### 📣 Digital Marketing &amp; Ads
+*META &bull; GOOGLE &bull; SOCIAL*
+- **Stack:** `Digital Marketing` &bull; `Meta Ads` &bull; `Google Ads` &bull; `Social Media Marketing`
+- Meta &amp; Google Ads practice through course projects
+- Social media content and campaign basics
 
-<img src="section-timeline.svg" alt="Career Timeline" width="100%">
+#### 🌐 Web Development
+*HTML &bull; CSS &bull; JAVASCRIPT &bull; REACT*
+- **Stack:** `HTML5` &bull; `CSS` &bull; `JavaScript` &bull; `React` &bull; `Bootstrap`
+- Building responsive layouts and learning by making real projects
 
-<img src="timeline.svg" alt="Career timeline: education 2019 to 2026, work 2024 to present" width="100%">
+#### ⚙️ Backend &amp; Databases
+*PYTHON &bull; DJANGO &bull; NODE.JS*
+- **Stack:** `Python` &bull; `Django` &bull; `Node.js` &bull; `PHP` &bull; `C++` &bull; `MySQL` &bull; `SQL Server` &bull; `Firebase`
+- Python command-line programs and database fundamentals
 
-<img src="divider.svg" alt="" width="100%">
+#### 🧰 Tools, Data &amp; Design
+*GIT &bull; EXCEL &bull; CANVA*
+- **Stack:** `Git` &bull; `GitHub` &bull; `MS Excel` &bull; `Canva` &bull; `Photoshop` &bull; `Foundations of Cybersecurity`
+- Data entry, billing, documentation, cost calculation and record management
 
-<img src="section-tools.svg" alt="Tools and Platforms" width="100%">
+#### 🌱 Currently Learning
+*DOCKER &bull; AWS &bull; REDIS*
+- **Next up:** `Docker` &bull; `AWS` &bull; `Redis`
 
-**Frontend**
+---
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+### 🌟 Projects
 
-**Backend**
+| # | Project | Tech Stack | Highlights | Links |
+| :-: | :--- | :--- | :--- | :---: |
+| 1 | 🗂️ **CLI Task Manager** | Python | Command-line task manager with a separate task summary analyzer script, built as a Project Studio assignment. | [💻 GitHub](https://github.com/komalaslam02/python-cli-task-manager) |
+| 2 | 🌐 **Personal Portfolio Website** | Web Development | Portfolio covering web development, eBay SEO listing and social media marketing. *(In progress)* | 🚧 Coming soon |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+---
 
-**Cloud & DevOps**
-
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-**Databases**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-**Tools**
-
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-
-**Marketplace & Marketing**
-
-![eBay SEO Listing](https://img.shields.io/badge/eBay_SEO_Listing-E53238?style=for-the-badge&logo=ebay&logoColor=white)
-![Digital Marketing](https://img.shields.io/badge/Digital_Marketing-8B5CF6?style=for-the-badge)
-![Meta & Google Ads](https://img.shields.io/badge/Meta_&_Google_Ads-0467DF?style=for-the-badge)
-![MS Excel](https://img.shields.io/badge/MS_Excel-217346?style=for-the-badge)
-![Foundations of Cybersecurity](https://img.shields.io/badge/Foundations_of_Cybersecurity-14B8A6?style=for-the-badge)
-
-<img src="divider.svg" alt="" width="100%">
-
-<img src="section-competencies.svg" alt="Core Competencies" width="100%">
-
-| Area | What it covers |
-|---|---|
-| Web development | HTML5, CSS, JavaScript, React, Bootstrap, Python, Django, Node.js, PHP, C++ |
-| Cloud & databases | Git, GitHub, AWS, Docker, MySQL, SQL Server, Firebase, Redis |
-| Design | Canva, Photoshop |
-| Marketplace listings | eBay SEO listings, product titles and descriptions, product research, competitive pricing, product presentation |
-| Digital marketing | Digital marketing foundations, Meta & Google Ads |
-| Data & billing | Data entry, billing, documentation, cost calculation, record management, MS Excel |
-| Security awareness | Foundations of Cybersecurity |
-| Languages | English, Urdu, Punjabi |
-
-<img src="divider.svg" alt="" width="100%">
-
-<img src="section-education.svg" alt="Education" width="100%">
-
-| Degree | Institute | Years | Result |
-|---|---|---|---|
-| Bachelor of Science in Computer Science | Gomal University | 2021 – 2026 | GPA 3.6 / 4.0 |
-| F.Sc. Pre-Engineering | The Educators | 2019 – 2021 | Grade A |
-
-<img src="divider.svg" alt="" width="100%">
-
-<img src="section-stats.svg" alt="GitHub Stats" width="100%">
+### 📊 GitHub Activity &amp; Real-Time Stats
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=komalaslam02&show_icons=true&theme=tokyonight&hide_border=true" alt="Komal Aslam's GitHub stats" height="170">
-<img src="https://streak-stats.demolab.com/?user=komalaslam02&theme=tokyonight&hide_border=true" alt="Komal Aslam's GitHub streak" height="170">
-
+  <img src="https://github-readme-stats.vercel.app/api?username=komalaslam02&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1a1a22&title_color=C2737F&icon_color=B4BECF&text_color=E4DAAE" alt="Komal's GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=komalaslam02&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1a22&title_color=C2737F&text_color=E4DAAE" alt="Top Languages" width="48%" />
 </div>
 
-<img src="divider.svg" alt="" width="100%">
+<div align="center" style="margin-top: 15px;">
+  <img src="https://streak-stats.demolab.com/?user=komalaslam02&theme=tokyonight&hide_border=true&background=1a1a22&ring=C2737F&fire=E4DAAE&currStreakLabel=C2737F&currStreakNum=E4DAAE&sideNums=E4DAAE&sideLabels=B4BECF&dates=B4BECF" alt="GitHub Streak" width="97%" />
+</div>
 
-<img src="section-connect.svg" alt="Let's Connect" width="100%">
+---
 
-Open to connecting about e-commerce listings, marketplace work and digital marketing.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/komal-aslam-4b2857289/)
-[![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:komalaslamdev@gmail.com)
-
-<img src="divider.svg" alt="" width="100%">
-
-<div align="center"><sub>Komal Aslam</sub></div>
+<div align="center">
+  <p>⚡ <em>"Work Together, Grow Together."</em></p>
+  <p>Crafted with 💙 by <strong>Komal Aslam</strong> &bull; © 2026</p>
+  <p>🔗 <strong>Connect:</strong> <a href="https://www.linkedin.com/in/komal-aslam-4b2857289/">LinkedIn</a> &bull; <a href="mailto:komalaslamdev@gmail.com">Email</a></p>
+</div>
